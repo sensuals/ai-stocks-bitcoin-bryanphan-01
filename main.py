@@ -1,6 +1,10 @@
 import os
 
-LINE = "AI stocks or Bitcoin: the call lands here."
+LINE = (
+    "AI stocks beat Bitcoin over the next 12 months: they sell into "
+    "payroll, the biggest budget on Earth, while Bitcoin sells into "
+    "savings, the most defended."
+)
 
 
 def main():
